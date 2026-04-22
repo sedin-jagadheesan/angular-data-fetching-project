@@ -1,0 +1,9 @@
+<button (click)="fetchProducts()">Fetch Products</button>
+
+<app-spinner></app-spinner>
+
+<ul>
+ @for(product of products();track product.id){
+    <li>{{product.id}}:{{product.title}}</li>
+ }
+</ul>
